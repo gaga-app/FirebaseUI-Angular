@@ -1,5 +1,65 @@
-<h1>FirebaseUI-Angular Sample</h1>
-<firebase-ui (signInSuccessWithAuthResult)="successCallback($event)"
-             (signInFailure)="errorCallback($event)"></firebase-ui>
-<button (click)="logout()">Logout</button>
-<button [routerLink]="['/page']">To second page</button>
+<main class="page">
+  <section class="card" aria-labelledby="tutor-page-title">
+    <header class="card__header">
+      <h1 id="tutor-page-title" class="title">
+        Connect with online
+        <br />
+        tutors now
+      </h1>
+
+      <p class="subtitle">
+        Get your online teacher within 60 minutes
+        <br />
+        in a full session, then proceed to book
+        <br />
+        more sessions as needed!
+      </p>
+    </header>
+
+    <div class="subjects" aria-label="Subjects">
+      <button type="button" class="chip">
+        <span class="chip__icon" aria-hidden="true">▦</span>
+        <span class="chip__label">Mathematics</span>
+      </button>
+
+      <button type="button" class="chip">
+        <span class="chip__icon" aria-hidden="true">⚗</span>
+        <span class="chip__label">Science</span>
+      </button>
+
+      <button type="button" class="chip">
+        <span class="chip__icon" aria-hidden="true">⚙</span>
+        <span class="chip__label">Physics</span>
+      </button>
+
+      <button type="button" class="chip">
+        <span class="chip__icon" aria-hidden="true">🧪</span>
+        <span class="chip__label">Chemistry</span>
+      </button>
+
+      <button type="button" class="chip">
+        <span class="chip__icon" aria-hidden="true">⌛</span>
+        <span class="chip__label">Biology</span>
+      </button>
+
+      <button type="button" class="chip">
+        <span class="chip__icon" aria-hidden="true">📖</span>
+        <span class="chip__label">Literature</span>
+      </button>
+    </div>
+
+    <div class="online">
+      <div class="avatars" aria-label="Teachers online">
+        <span class="avatar avatar--1" aria-hidden="true"></span>
+        <span class="avatar avatar--2" aria-hidden="true"></span>
+        <span class="avatar avatar--3" aria-hidden="true"></span>
+        <span class="avatar avatar--4" aria-hidden="true"></span>
+      </div>
+      <p class="online__text"><strong>25+</strong> teachers online</p>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="cta">Ask Question Now!</button>
+    </div>
+  </section>
+</main>
